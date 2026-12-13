@@ -157,8 +157,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://archives.boost.io/release/1.92.0/source/boost_1_92_0.tar.gz",
-                            "sha256": "c4a3b310ddd2472416e091067166b0713be97c63f38c212c484ada022fd296ce",
+                            "url": "https://archives.boost.io/release/1.93.0/source/boost_1_93_0.tar.gz",
+                            "sha256": "63439228b95bae035ca1c61c3e30fce9d85ffd1adb3ccb759ef99f017b9aa9c2",
                             "x-checker-data": {
                                 "type": "anitya",
                                 "project-id": 6845,
@@ -243,8 +243,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10080/ghostscript-10.08.0.tar.gz",
-                            "sha256": "caf199e3f233f1290b27d0972d636f66c303355f2353309b7bfddf1edda06b3d",
+                            "url": "https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10081/ghostscript-10.08.1.tar.gz",
+                            "sha256": "a5e504299d3a605b86d7306d73f8be37a4531a492de2bccc22f4c3ff3b1c6594",
                             "x-checker-data": {
                                 "type": "anitya",
                                 "project-id": 1157,
@@ -319,8 +319,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://poppler.freedesktop.org/poppler-26.04.0.tar.xz",
-                            "sha256": "b0955163114af96bc0106f68cb24daf973a629462453d8b82775f81b0d4e0693",
+                            "url": "https://poppler.freedesktop.org/poppler-26.12.0.tar.xz",
+                            "sha256": "1c15f3b4ce790e30bc3c4d32d98efb068a4d48701820ea377d257ced083be024",
                             "x-checker-data": {
                                 "type": "anitya",
                                 "project-id": 3686,
@@ -468,8 +468,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://github.com/OpenPrinting/cups/releases/download/v2.4.20/cups-2.4.20-source.tar.gz",
-                            "sha256": "ab4d9cd7f3e58060091d2b24972223d6401675f11c49b65abf4f6ef31dea22ff",
+                            "url": "https://github.com/OpenPrinting/cups/releases/download/v2.4.21/cups-2.4.21-source.tar.gz",
+                            "sha256": "7ec48cf2a818266a31f8c38cb4c986c689f7776605de83b352a55e7281bea70f",
                             "x-checker-data": {
                                 "type": "anitya",
                                 "project-id": 380,
